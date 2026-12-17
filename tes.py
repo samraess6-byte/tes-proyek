@@ -1,1 +1,1 @@
-print("eeii dari vscode.dev!")
+print(eeii dari vscode.dev!)
